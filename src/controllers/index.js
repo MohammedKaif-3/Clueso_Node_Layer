@@ -1,4 +1,7 @@
-module.exports = {
-    InfoController: require('./info-controller.js'),
-    FrontendController: require('./frontend-controller.js'),
-}
+import * as InfoController from './info-controller.js';
+import * as FrontendController from './frontend-controller.js';
+
+export {
+  InfoController,
+  FrontendController,
+};

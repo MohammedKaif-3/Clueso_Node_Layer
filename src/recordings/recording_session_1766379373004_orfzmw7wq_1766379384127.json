@@ -1,0 +1,14 @@
+{
+  "sessionId": "session_1766379373004_orfzmw7wq",
+  "startTime": 1766379373027,
+  "endTime": 1766379384073,
+  "url": "http://localhost:3000/dashboard",
+  "viewport": {
+    "width": 1366,
+    "height": 627
+  },
+  "events": [],
+  "videoPath": "C:\\Users\\admin\\Desktop\\PROJECT 2\\Clueso_Node_layer\\src\\recordings\\recording_session_1766379373004_orfzmw7wq_video.webm",
+  "audioPath": null,
+  "processedAt": "2025-12-22T04:56:24.127Z"
+}

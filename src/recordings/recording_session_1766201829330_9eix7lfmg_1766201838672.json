@@ -1,0 +1,45 @@
+{
+  "sessionId": "session_1766201829330_9eix7lfmg",
+  "startTime": 1766201829614,
+  "endTime": 1766201838658,
+  "url": "https://www.google.com/search?q=sharing&sca_esv=6c98331b2701dd74&source=hp&ei=dg9GabSHK6GGnesPy_W26QE&iflsig=AOw8s4IAAAAAaUYdhgUoCxcjJY74qV1s55QeL7QIiz1j&ved=0ahUKEwi0mtTLlMuRAxUhQ2cHHcu6LR0Q4dUDCB8&uact=5&oq=sharing&gs_lp=Egdnd3Mtd2l6IgdzaGFyaW5nMggQABiABBixAzIIEAAYgAQYsQMyCBAAGIAEGLEDMgUQABiABDIIEAAYgAQYsQMyBRAAGIAEMggQLhiABBixAzIFEAAYgAQyBRAAGIAEMgUQABiABEjxpA9Q_QdYiaMPcAd4AJABAJgB8wGgAYQUqgEGMC4yLjEwuAEDyAEA-AEBmAIToALVFagCCsICChAuGAMY6gIYjwHCAgoQABgDGOoCGI8BwgIMEAAYAxjqAhgKGI8BwgILEAAYgAQYsQMYgwHCAhEQLhiABBixAxjRAxiDARjHAcICERAAGIAEGLEDGIMBGIoFGI0GwgILEC4YgAQYsQMYgwHCAg4QLhiABBixAxjRAxjHAcICBRAuGIAEwgIOEAAYgAQYsQMYgwEYigXCAg4QABiABBixAxiKBRiNBsICERAuGIAEGLEDGIMBGIoFGI0GwgIEEC4YA8ICDhAuGIAEGLEDGIMBGIoFwgIEEAAYA5gDDfEFViE2irl-l6KSBwY3LjAuMTKgB6qBAbIHBDItMTK4B4cVwgcGMi01LjE0yAeqAYAIAA&sclient=gws-wiz",
+  "viewport": {
+    "width": 1366,
+    "height": 679
+  },
+  "events": [
+    {
+      "timestamp": 7435,
+      "type": "scroll",
+      "metadata": {
+        "url": "https://www.google.com/search?q=sharing&sca_esv=6c98331b2701dd74&source=hp&ei=dg9GabSHK6GGnesPy_W26QE&iflsig=AOw8s4IAAAAAaUYdhgUoCxcjJY74qV1s55QeL7QIiz1j&ved=0ahUKEwi0mtTLlMuRAxUhQ2cHHcu6LR0Q4dUDCB8&uact=5&oq=sharing&gs_lp=Egdnd3Mtd2l6IgdzaGFyaW5nMggQABiABBixAzIIEAAYgAQYsQMyCBAAGIAEGLEDMgUQABiABDIIEAAYgAQYsQMyBRAAGIAEMggQLhiABBixAzIFEAAYgAQyBRAAGIAEMgUQABiABEjxpA9Q_QdYiaMPcAd4AJABAJgB8wGgAYQUqgEGMC4yLjEwuAEDyAEA-AEBmAIToALVFagCCsICChAuGAMY6gIYjwHCAgoQABgDGOoCGI8BwgIMEAAYAxjqAhgKGI8BwgILEAAYgAQYsQMYgwHCAhEQLhiABBixAxjRAxiDARjHAcICERAAGIAEGLEDGIMBGIoFGI0GwgILEC4YgAQYsQMYgwHCAg4QLhiABBixAxjRAxjHAcICBRAuGIAEwgIOEAAYgAQYsQMYgwEYigXCAg4QABiABBixAxiKBRiNBsICERAuGIAEGLEDGIMBGIoFGI0GwgIEEC4YA8ICDhAuGIAEGLEDGIMBGIoFwgIEEAAYA5gDDfEFViE2irl-l6KSBwY3LjAuMTKgB6qBAbIHBDItMTK4B4cVwgcGMi01LjE0yAeqAYAIAA&sclient=gws-wiz",
+        "viewport": {
+          "width": 1366,
+          "height": 679
+        },
+        "scrollPosition": {
+          "x": 0,
+          "y": 272
+        }
+      }
+    },
+    {
+      "timestamp": 8179,
+      "type": "scroll",
+      "metadata": {
+        "url": "https://www.google.com/search?q=sharing&sca_esv=6c98331b2701dd74&source=hp&ei=dg9GabSHK6GGnesPy_W26QE&iflsig=AOw8s4IAAAAAaUYdhgUoCxcjJY74qV1s55QeL7QIiz1j&ved=0ahUKEwi0mtTLlMuRAxUhQ2cHHcu6LR0Q4dUDCB8&uact=5&oq=sharing&gs_lp=Egdnd3Mtd2l6IgdzaGFyaW5nMggQABiABBixAzIIEAAYgAQYsQMyCBAAGIAEGLEDMgUQABiABDIIEAAYgAQYsQMyBRAAGIAEMggQLhiABBixAzIFEAAYgAQyBRAAGIAEMgUQABiABEjxpA9Q_QdYiaMPcAd4AJABAJgB8wGgAYQUqgEGMC4yLjEwuAEDyAEA-AEBmAIToALVFagCCsICChAuGAMY6gIYjwHCAgoQABgDGOoCGI8BwgIMEAAYAxjqAhgKGI8BwgILEAAYgAQYsQMYgwHCAhEQLhiABBixAxjRAxiDARjHAcICERAAGIAEGLEDGIMBGIoFGI0GwgILEC4YgAQYsQMYgwHCAg4QLhiABBixAxjRAxjHAcICBRAuGIAEwgIOEAAYgAQYsQMYgwEYigXCAg4QABiABBixAxiKBRiNBsICERAuGIAEGLEDGIMBGIoFGI0GwgIEEC4YA8ICDhAuGIAEGLEDGIMBGIoFwgIEEAAYA5gDDfEFViE2irl-l6KSBwY3LjAuMTKgB6qBAbIHBDItMTK4B4cVwgcGMi01LjE0yAeqAYAIAA&sclient=gws-wiz",
+        "viewport": {
+          "width": 1366,
+          "height": 679
+        },
+        "scrollPosition": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    }
+  ],
+  "videoPath": null,
+  "audioPath": null,
+  "processedAt": "2025-12-20T03:37:18.672Z"
+}

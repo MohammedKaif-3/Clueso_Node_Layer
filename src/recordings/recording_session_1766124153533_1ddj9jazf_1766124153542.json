@@ -1,0 +1,386 @@
+{
+  "sessionId": "session_1766124153533_1ddj9jazf",
+  "startTime": 1766124093533,
+  "endTime": 1766124153533,
+  "url": "https://www.google.com/search?q=share&sca_esv=4349badbe1162cc9&source=hp&ei=E-FEaeLRO7vH4-EPo4_HwQ4&iflsig=AOw8s4IAAAAAaUTvJCtlW8JVUawF7XLcuYFLRhi9vfbb&ved=0ahUKEwiip6yb9MiRAxW74zgGHaPHMegQ4dUDCB8&uact=5&oq=share&gs_lp=Egdnd3Mtd2l6IgVzaGFyZTIFEC4YgAQyCBAAGIAEGLEDMgQQABgDMggQABiABBixAzIFEAAYgAQyBRAAGIAEMgUQABiABDIIEAAYgAQYsQMyBRAAGIAEMggQABiABBixA0iPP1DgJFi2PXADeACQAQCYAaoCoAGrC6oBAzItNrgBA8gBAPgBAZgCCaACmAyoAgrCAgoQABgDGOoCGI8BwgIKEC4YAxjqAhiPAcICCxAAGIAEGLEDGIMBwgIREAAYgAQYsQMYgwEYigUYjQbCAhAQABiABBixAxiDARiKBRgKwgIREC4YgAQYsQMY0QMYgwEYxwHCAggQLhiABBixA8ICDhAuGIAEGLEDGNEDGMcBwgIOEAAYgAQYsQMYgwEYigXCAg4QABiABBixAxiKBRiNBsICCxAuGIAEGNEDGMcBwgIOEC4YgAQYsQMYgwEYigWYAzvxBdwVNaclgxaRkgcHMy4wLjUuMaAHnUmyBwUyLTUuMbgH0gvCBwcyLTguNS0xyAdbgAgA&sclient=gws-wiz",
+  "viewport": {
+    "width": 0,
+    "height": 0
+  },
+  "events": [
+    {
+      "timestamp": 27287,
+      "type": "click",
+      "target": {
+        "tag": "TEXTAREA",
+        "id": "APjFqb",
+        "classes": [
+          "gLFyf"
+        ],
+        "text": null,
+        "selector": "#APjFqb",
+        "bbox": {
+          "x": 390,
+          "y": 206,
+          "width": 440,
+          "height": 50
+        },
+        "attributes": {
+          "aria-label": "Search",
+          "name": "q",
+          "role": "combobox"
+        }
+      },
+      "metadata": {
+        "url": "https://www.google.com/?zx=1766121749175&no_sw_cr=1",
+        "viewport": {
+          "width": 1366,
+          "height": 679
+        }
+      }
+    },
+    {
+      "timestamp": 32011,
+      "type": "type",
+      "target": {
+        "tag": "TEXTAREA",
+        "id": "APjFqb",
+        "classes": [
+          "gLFyf"
+        ],
+        "text": null,
+        "selector": "#APjFqb",
+        "bbox": {
+          "x": 383,
+          "y": 206,
+          "width": 440,
+          "height": 50
+        },
+        "attributes": {
+          "aria-label": "Search",
+          "name": "q",
+          "role": "combobox"
+        },
+        "type": "textarea",
+        "name": "q"
+      },
+      "value": "h",
+      "metadata": {
+        "url": "https://www.google.com/?zx=1766121749175&no_sw_cr=1",
+        "viewport": {
+          "width": 1366,
+          "height": 679
+        }
+      }
+    },
+    {
+      "timestamp": 32163,
+      "type": "type",
+      "target": {
+        "tag": "TEXTAREA",
+        "id": "APjFqb",
+        "classes": [
+          "gLFyf"
+        ],
+        "text": null,
+        "selector": "#APjFqb",
+        "bbox": {
+          "x": 383,
+          "y": 206,
+          "width": 480,
+          "height": 50
+        },
+        "attributes": {
+          "aria-label": "Search",
+          "name": "q",
+          "role": "combobox"
+        },
+        "type": "textarea",
+        "name": "q"
+      },
+      "value": "he",
+      "metadata": {
+        "url": "https://www.google.com/?zx=1766121749175&no_sw_cr=1",
+        "viewport": {
+          "width": 1366,
+          "height": 679
+        }
+      }
+    },
+    {
+      "timestamp": 33324,
+      "type": "type",
+      "target": {
+        "tag": "TEXTAREA",
+        "id": "APjFqb",
+        "classes": [
+          "gLFyf"
+        ],
+        "text": null,
+        "selector": "#APjFqb",
+        "bbox": {
+          "x": 383,
+          "y": 206,
+          "width": 480,
+          "height": 50
+        },
+        "attributes": {
+          "aria-label": "Search",
+          "name": "q",
+          "role": "combobox"
+        },
+        "type": "textarea",
+        "name": "q"
+      },
+      "value": "h",
+      "metadata": {
+        "url": "https://www.google.com/?zx=1766121749175&no_sw_cr=1",
+        "viewport": {
+          "width": 1366,
+          "height": 679
+        }
+      }
+    },
+    {
+      "timestamp": 33530,
+      "type": "type",
+      "target": {
+        "tag": "TEXTAREA",
+        "id": "APjFqb",
+        "classes": [
+          "gLFyf"
+        ],
+        "text": null,
+        "selector": "#APjFqb",
+        "bbox": {
+          "x": 383,
+          "y": 206,
+          "width": 480,
+          "height": 50
+        },
+        "attributes": {
+          "aria-label": "Search",
+          "name": "q",
+          "role": "combobox"
+        },
+        "type": "textarea",
+        "name": "q"
+      },
+      "value": "",
+      "metadata": {
+        "url": "https://www.google.com/?zx=1766121749175&no_sw_cr=1",
+        "viewport": {
+          "width": 1366,
+          "height": 679
+        }
+      }
+    },
+    {
+      "timestamp": 34281,
+      "type": "type",
+      "target": {
+        "tag": "TEXTAREA",
+        "id": "APjFqb",
+        "classes": [
+          "gLFyf"
+        ],
+        "text": null,
+        "selector": "#APjFqb",
+        "bbox": {
+          "x": 383,
+          "y": 206,
+          "width": 440,
+          "height": 50
+        },
+        "attributes": {
+          "aria-label": "Search",
+          "name": "q",
+          "role": "combobox"
+        },
+        "type": "textarea",
+        "name": "q"
+      },
+      "value": "s",
+      "metadata": {
+        "url": "https://www.google.com/?zx=1766121749175&no_sw_cr=1",
+        "viewport": {
+          "width": 1366,
+          "height": 679
+        }
+      }
+    },
+    {
+      "timestamp": 34458,
+      "type": "type",
+      "target": {
+        "tag": "TEXTAREA",
+        "id": "APjFqb",
+        "classes": [
+          "gLFyf"
+        ],
+        "text": null,
+        "selector": "#APjFqb",
+        "bbox": {
+          "x": 383,
+          "y": 206,
+          "width": 480,
+          "height": 50
+        },
+        "attributes": {
+          "aria-label": "Search",
+          "name": "q",
+          "role": "combobox"
+        },
+        "type": "textarea",
+        "name": "q"
+      },
+      "value": "sh",
+      "metadata": {
+        "url": "https://www.google.com/?zx=1766121749175&no_sw_cr=1",
+        "viewport": {
+          "width": 1366,
+          "height": 679
+        }
+      }
+    },
+    {
+      "timestamp": 34650,
+      "type": "type",
+      "target": {
+        "tag": "TEXTAREA",
+        "id": "APjFqb",
+        "classes": [
+          "gLFyf"
+        ],
+        "text": null,
+        "selector": "#APjFqb",
+        "bbox": {
+          "x": 383,
+          "y": 206,
+          "width": 480,
+          "height": 50
+        },
+        "attributes": {
+          "aria-label": "Search",
+          "name": "q",
+          "role": "combobox"
+        },
+        "type": "textarea",
+        "name": "q"
+      },
+      "value": "sha",
+      "metadata": {
+        "url": "https://www.google.com/?zx=1766121749175&no_sw_cr=1",
+        "viewport": {
+          "width": 1366,
+          "height": 679
+        }
+      }
+    },
+    {
+      "timestamp": 35040,
+      "type": "type",
+      "target": {
+        "tag": "TEXTAREA",
+        "id": "APjFqb",
+        "classes": [
+          "gLFyf"
+        ],
+        "text": null,
+        "selector": "#APjFqb",
+        "bbox": {
+          "x": 383,
+          "y": 206,
+          "width": 480,
+          "height": 50
+        },
+        "attributes": {
+          "aria-label": "Search",
+          "name": "q",
+          "role": "combobox"
+        },
+        "type": "textarea",
+        "name": "q"
+      },
+      "value": "shar",
+      "metadata": {
+        "url": "https://www.google.com/?zx=1766121749175&no_sw_cr=1",
+        "viewport": {
+          "width": 1366,
+          "height": 679
+        }
+      }
+    },
+    {
+      "timestamp": 35169,
+      "type": "type",
+      "target": {
+        "tag": "TEXTAREA",
+        "id": "APjFqb",
+        "classes": [
+          "gLFyf"
+        ],
+        "text": null,
+        "selector": "#APjFqb",
+        "bbox": {
+          "x": 383,
+          "y": 206,
+          "width": 480,
+          "height": 50
+        },
+        "attributes": {
+          "aria-label": "Search",
+          "name": "q",
+          "role": "combobox"
+        },
+        "type": "textarea",
+        "name": "q"
+      },
+      "value": "share",
+      "metadata": {
+        "url": "https://www.google.com/?zx=1766121749175&no_sw_cr=1",
+        "viewport": {
+          "width": 1366,
+          "height": 679
+        }
+      }
+    },
+    {
+      "timestamp": 35676,
+      "type": "type",
+      "target": {
+        "tag": "TEXTAREA",
+        "id": "APjFqb",
+        "classes": [
+          "gLFyf"
+        ],
+        "text": null,
+        "selector": "#APjFqb",
+        "bbox": {
+          "x": 390,
+          "y": 206,
+          "width": 480,
+          "height": 50
+        },
+        "attributes": {
+          "aria-label": "Search",
+          "name": "q",
+          "role": "combobox"
+        },
+        "type": "textarea",
+        "name": "q"
+      },
+      "value": "share",
+      "metadata": {
+        "url": "https://www.google.com/?zx=1766121749175&no_sw_cr=1",
+        "viewport": {
+          "width": 1366,
+          "height": 679
+        }
+      }
+    }
+  ],
+  "videoPath": null,
+  "audioPath": null,
+  "processedAt": "2025-12-19T06:02:33.542Z"
+}

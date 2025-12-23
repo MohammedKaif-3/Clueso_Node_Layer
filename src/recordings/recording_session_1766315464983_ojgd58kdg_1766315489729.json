@@ -1,0 +1,259 @@
+{
+  "sessionId": "session_1766315464983_ojgd58kdg",
+  "startTime": 1766315465236,
+  "endTime": 1766315489684,
+  "url": "http://localhost:3000/dashboard",
+  "viewport": {
+    "width": 1366,
+    "height": 679
+  },
+  "events": [
+    {
+      "timestamp": 6951,
+      "type": "click",
+      "target": {
+        "tag": "MAIN",
+        "id": null,
+        "classes": [
+          "flex-1",
+          "px-6",
+          "py-6"
+        ],
+        "text": "No recordings yet",
+        "selector": "main.flex-1.px-6.py-6",
+        "bbox": {
+          "x": 256,
+          "y": 56,
+          "width": 1110,
+          "height": 623
+        },
+        "attributes": {}
+      },
+      "metadata": {
+        "url": "http://localhost:3000/dashboard",
+        "viewport": {
+          "width": 1366,
+          "height": 679
+        }
+      }
+    },
+    {
+      "timestamp": 9420,
+      "type": "click",
+      "target": {
+        "tag": "ASIDE",
+        "id": null,
+        "classes": [
+          "w-64",
+          "bg-white",
+          "border-r",
+          "px-4",
+          "py-6",
+          "flex",
+          "flex-col"
+        ],
+        "text": "CluesoShaik Syedshaiksyed030@gmail.comRecordingsTemplatesSettingsLogout",
+        "selector": "aside.w-64.bg-white.border-r.px-4.py-6.flex.flex-col",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 256,
+          "height": 679
+        },
+        "attributes": {}
+      },
+      "metadata": {
+        "url": "http://localhost:3000/dashboard",
+        "viewport": {
+          "width": 1366,
+          "height": 679
+        }
+      }
+    },
+    {
+      "timestamp": 10049,
+      "type": "click",
+      "target": {
+        "tag": "MAIN",
+        "id": null,
+        "classes": [
+          "flex-1",
+          "px-6",
+          "py-6"
+        ],
+        "text": "No recordings yet",
+        "selector": "main.flex-1.px-6.py-6",
+        "bbox": {
+          "x": 256,
+          "y": 56,
+          "width": 1110,
+          "height": 623
+        },
+        "attributes": {}
+      },
+      "metadata": {
+        "url": "http://localhost:3000/dashboard",
+        "viewport": {
+          "width": 1366,
+          "height": 679
+        }
+      }
+    },
+    {
+      "timestamp": 11872,
+      "type": "click",
+      "target": {
+        "tag": "HEADER",
+        "id": null,
+        "classes": [
+          "h-14",
+          "bg-white",
+          "border-b",
+          "px-6",
+          "flex",
+          "items-center",
+          "justify-between"
+        ],
+        "text": "RecordingsNew recording",
+        "selector": "header.h-14.bg-white.border-b.px-6.flex.items-center.justify-between",
+        "bbox": {
+          "x": 256,
+          "y": 0,
+          "width": 1110,
+          "height": 56
+        },
+        "attributes": {}
+      },
+      "metadata": {
+        "url": "http://localhost:3000/dashboard",
+        "viewport": {
+          "width": 1366,
+          "height": 679
+        }
+      }
+    },
+    {
+      "timestamp": 12453,
+      "type": "click",
+      "target": {
+        "tag": "MAIN",
+        "id": null,
+        "classes": [
+          "flex-1",
+          "px-6",
+          "py-6"
+        ],
+        "text": "No recordings yet",
+        "selector": "main.flex-1.px-6.py-6",
+        "bbox": {
+          "x": 256,
+          "y": 56,
+          "width": 1110,
+          "height": 623
+        },
+        "attributes": {}
+      },
+      "metadata": {
+        "url": "http://localhost:3000/dashboard",
+        "viewport": {
+          "width": 1366,
+          "height": 679
+        }
+      }
+    },
+    {
+      "timestamp": 14962,
+      "type": "click",
+      "target": {
+        "tag": "ASIDE",
+        "id": null,
+        "classes": [
+          "w-64",
+          "bg-white",
+          "border-r",
+          "px-4",
+          "py-6",
+          "flex",
+          "flex-col"
+        ],
+        "text": "CluesoShaik Syedshaiksyed030@gmail.comRecordingsTemplatesSettingsLogout",
+        "selector": "aside.w-64.bg-white.border-r.px-4.py-6.flex.flex-col",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 256,
+          "height": 679
+        },
+        "attributes": {}
+      },
+      "metadata": {
+        "url": "http://localhost:3000/dashboard",
+        "viewport": {
+          "width": 1366,
+          "height": 679
+        }
+      }
+    },
+    {
+      "timestamp": 15754,
+      "type": "click",
+      "target": {
+        "tag": "MAIN",
+        "id": null,
+        "classes": [
+          "flex-1",
+          "px-6",
+          "py-6"
+        ],
+        "text": "No recordings yet",
+        "selector": "main.flex-1.px-6.py-6",
+        "bbox": {
+          "x": 256,
+          "y": 56,
+          "width": 1110,
+          "height": 623
+        },
+        "attributes": {}
+      },
+      "metadata": {
+        "url": "http://localhost:3000/dashboard",
+        "viewport": {
+          "width": 1366,
+          "height": 679
+        }
+      }
+    },
+    {
+      "timestamp": 20784,
+      "type": "click",
+      "target": {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [
+          "font-semibold",
+          "text-sm",
+          "text-gray-900"
+        ],
+        "text": "Clueso",
+        "selector": "span.font-semibold.text-sm.text-gray-900",
+        "bbox": {
+          "x": 52,
+          "y": 28,
+          "width": 42,
+          "height": 20
+        },
+        "attributes": {}
+      },
+      "metadata": {
+        "url": "http://localhost:3000/dashboard",
+        "viewport": {
+          "width": 1366,
+          "height": 679
+        }
+      }
+    }
+  ],
+  "videoPath": "C:\\Users\\admin\\Desktop\\PROJECT 2\\Clueso_Node_layer\\src\\recordings\\recording_session_1766315464983_ojgd58kdg_video.webm",
+  "audioPath": null,
+  "processedAt": "2025-12-21T11:11:29.729Z"
+}

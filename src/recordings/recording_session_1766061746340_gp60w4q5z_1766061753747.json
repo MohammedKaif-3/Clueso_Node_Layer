@@ -1,0 +1,14 @@
+{
+  "sessionId": "session_1766061746340_gp60w4q5z",
+  "startTime": 1766061746611,
+  "endTime": 1766061753733,
+  "url": "http://localhost:3000/",
+  "viewport": {
+    "width": 1366,
+    "height": 679
+  },
+  "events": [],
+  "videoPath": null,
+  "audioPath": null,
+  "processedAt": "2025-12-18T12:42:33.747Z"
+}

@@ -1,6 +1,6 @@
-const { createClient } = require('@deepgram/sdk');
-const fs = require('fs');
-const { Logger } = require('../config');
+import { createClient } from '@deepgram/sdk';
+import fs from 'fs';
+import { Logger } from '../config/index.js';
 
 class DeepgramService {
   constructor() {
@@ -33,7 +33,11 @@ class DeepgramService {
       const audioStream = fs.createReadStream(audioPath);
       const options = this._buildOptions(audioPath, userOptions);
 
-      const { result, error } = await this.client.listen.prerecorded.transcribeFile(audioStream, options);
+      const { result, error } =
+        await this.client.listen.prerecorded.transcribeFile(
+          audioStream,
+          options
+        );
 
       if (error) throw error;
 
@@ -58,11 +62,17 @@ class DeepgramService {
         throw new Error('audioBuffer must be a Buffer');
       }
 
-      Logger.info(`[Deepgram] Transcribing buffer (${audioBuffer.length} bytes)`);
+      Logger.info(
+        `[Deepgram] Transcribing buffer (${audioBuffer.length} bytes)`
+      );
 
       const options = this._buildOptions(null, userOptions);
 
-      const { result, error } = await this.client.listen.prerecorded.transcribeFile(audioBuffer, options);
+      const { result, error } =
+        await this.client.listen.prerecorded.transcribeFile(
+          audioBuffer,
+          options
+        );
 
       if (error) throw error;
 
@@ -89,7 +99,9 @@ class DeepgramService {
       utterances: true,
       utterance_silence: 100,
       filler_words: true,
-      mimetype: audioPath ? this._detectMimeType(audioPath) : 'audio/webm',
+      mimetype: audioPath
+        ? this._detectMimeType(audioPath)
+        : 'audio/webm',
 
       ...userOptions,
     };
@@ -112,13 +124,17 @@ class DeepgramService {
 
     const text = timeline.map(t => t.text).join(' ');
 
-    Logger.info('[Deepgram] Final timeline built with', timeline.length, 'segments');
+    Logger.info(
+      '[Deepgram] Final timeline built with',
+      timeline.length,
+      'segments'
+    );
 
     return {
-      text,          // main readable transcript
-      timeline,      // KEY timeline with silence
+      text,      // main readable transcript
+      timeline,  // timeline with silence
       metadata: result.metadata,
-      raw: result
+      raw: result,
     };
   }
 
@@ -140,4 +156,4 @@ class DeepgramService {
   }
 }
 
-module.exports = new DeepgramService();
+export default new DeepgramService();
