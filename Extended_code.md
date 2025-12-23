@@ -5,6 +5,9 @@ This project focuses on **product understanding**, **system integration**, and *
 
 ---
 
+🔗 **Demo Video and Documentation:**  
+[View on Google Drive](https://drive.google.com/drive/folders/1L7R5WzAPOEGCvd82SCuyd_IcUfXiPlra?usp=drive_link)
+
 ## 🚀 What This Project Is
 
 This is a **working, extensible clone of Clueso.io**, covering its **core workflows**:
